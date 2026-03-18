@@ -1,0 +1,37 @@
+Q3 2024 Finance Operations Review — Internal Report
+
+Date: October 15, 2024
+Prepared by: Finance Operations Team
+Stakeholders: CFO, Controller, Treasury Lead, Tax Director
+
+Executive Summary
+
+The Finance Operations team completed Q3 2024 with strong performance across reconciliation, payment processing, and compliance workstreams. Total transactions processed: 1.2 million. Reconciliation accuracy: 99.4%. Three outstanding audit items were closed during the quarter.
+
+Key Highlights
+
+Revenue reconciliation for July-September was completed on October 8, five days ahead of schedule. The automated matching process flagged 842 exceptions, of which 98% were resolved within 24 hours.
+
+Treasury reported a net cash position of $48.7 million as of September 30. FX exposure was hedged at 87% for Q4 2024 obligations. Two counterparty limits were adjusted following credit review.
+
+The Tax team submitted all quarterly estimated payments totalling $3.2 million by the September 15 deadline. Transfer pricing documentation for EMEA entities was updated following the OECD Pillar Two guidance published in August.
+
+Issues and Risks
+
+1. Vendor invoice processing backlog: As of October 1, 312 invoices older than 30 days remain unprocessed due to a system integration issue with the ERP upgrade. The engineering team expects resolution by October 20, 2024. Financial impact estimated at $1.4 million in delayed payables.
+
+2. FX volatility: GBP/USD movement in September created a $240,000 unrealised loss on unhedged positions. Treasury is reviewing hedging policy for Q4.
+
+3. Headcount: One senior accountant vacancy remains open. Interim coverage is in place via contractor engagement at $85/hour.
+
+Action Items
+
+- Controller to review and approve reconciliation sign-off by October 18.
+- Treasury to present updated hedging policy to CFO by October 25.
+- Engineering to provide ERP fix confirmation by October 20.
+- HR to extend contractor engagement through November 30.
+- Tax team to begin Q4 provision calculations week of October 21.
+
+Next Review
+
+Q4 interim review scheduled for January 10, 2025.
